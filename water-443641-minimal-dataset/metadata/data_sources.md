@@ -40,8 +40,4 @@ This package contains processed minimal tables only. Original third-party raster
 - GEE collection identified in the processing script: `JRC/GHSL/P2023A/GHS_BUILT_S`.
 - Use in manuscript: built-surface share within 10-km buffers in 2000 and 2015 and 2000-2015 change.
 
-## Products mentioned in the prompt but not found as active inputs
 
-Dynamic World and VIIRS night-time lights were searched for in the current project scripts and manuscript-related files. They were not found as active data inputs in the processed 2003-2024 workflow and are therefore not included in this minimal dataset package.
-
-No login credentials, private account names, raw rasters, or provider-hosted source data are included.
