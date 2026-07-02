@@ -1,0 +1,66 @@
+project:
+  name: fujian_coastal_chla
+  random_seed: 42
+  start_year: 2003
+  end_year: 2019
+
+paths:
+  raw_csv: data/raw/fujian_chla_monthly_dataset_2003_2019.csv
+  processed_dir: data/processed
+  figures_dir: output/figures
+  tables_dir: output/tables
+  reports_dir: output/reports
+  models_dir: output/models
+
+preprocessing:
+  min_chl_days_main: 3
+  min_chl_days_sensitivity: 5
+  low_sample_cell_threshold: 5
+  crs: EPSG:4326
+
+anomaly:
+  climatology_start_year: 2003
+  climatology_end_year: 2019
+  min_cell_month_observations: 5
+  high_percentile: 0.90
+
+clustering:
+  max_k: 6
+  min_cluster_fraction: 0.03
+
+ml:
+  random_test_size: 0.20
+  group_splits: 5
+  time_train_end_year: 2015
+  time_test_start_year: 2016
+  include_year_term: true
+  classification_target: high_anomaly
+  regression_target: z_chla
+  predictors:
+    - sst_c
+    - precip_mm
+    - u10_ms
+    - v10_ms
+    - wind_speed_ms
+    - air_temp_c
+    - dist_to_mouth_km
+    - bay_area_km2
+    - water_fraction_2km
+    - built_share_pct_2000_10km
+    - built_share_pct_2015_10km
+    - built_growth_pp_2000_2015_10km
+    - month_sin
+    - month_cos
+    - year_centered
+  pdp_features:
+    - sst_c
+    - precip_mm
+    - wind_speed_ms
+    - dist_to_mouth_km
+    - built_growth_pp_2000_2015_10km
+
+figures:
+  dpi: 450
+  formats:
+    - png
+    - svg

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the associated Water manuscript."
+title: "Minimal dataset for Water manuscript water-443641"
+version: "1.0.0"
+date-released: "2026-07-02"
+authors:
+  - family-names: "TO-BE-UPDATED"
+    given-names: "Manuscript authors"
+repository-code: "TO-BE-UPDATED"
+license: "CC-BY-4.0"

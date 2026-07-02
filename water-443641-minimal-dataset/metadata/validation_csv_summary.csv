@@ -1,0 +1,7 @@
+file,rows,columns,empty,size_bytes
+data/sampling_cells.csv,122,16,False,29660
+data/monthly_chla_summary.csv,19003,27,False,7777869
+data/climatology_phenology_metrics.csv,122,37,False,62708
+data/high_anomaly_frequency.csv,122,11,False,21649
+data/monitoring_priority_classes.csv,122,26,False,42709
+data/ml_input_table.csv,19003,29,False,7221362

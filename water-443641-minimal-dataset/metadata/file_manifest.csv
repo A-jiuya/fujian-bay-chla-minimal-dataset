@@ -1,0 +1,16 @@
+file_path,description,row_count,column_count,main_key_fields,notes
+data/sampling_cells.csv,Sampling-cell attributes for the 122 common cells used in the primary 2003-2024 analysis.,122,16,"analysis_cell_set, cell_id, bay_id",UTF-8 CSV; processed minimal data; no raw rasters.
+data/monthly_chla_summary.csv,Monthly geometric-mean satellite-derived Chl-a summaries and ancillary variables.,19003,27,"analysis_cell_set, cell_id, date, year, month",UTF-8 CSV; processed minimal data; no raw rasters.
+data/climatology_phenology_metrics.csv,"Cell-level climatological, phenological, and exploratory seasonal-rhythm regime metrics.",122,37,"analysis_cell_set, cell_id, bay_id, regime",UTF-8 CSV; processed minimal data; no raw rasters.
+data/high_anomaly_frequency.csv,"Cell-level high-anomaly frequencies under cell-month, bay-month, and regional-month P90 definitions.",122,11,"analysis_cell_set, cell_id, bay_id",UTF-8 CSV; processed minimal data; no raw rasters.
+data/monitoring_priority_classes.csv,Cell-level monitoring-priority classes and score components.,122,26,"analysis_cell_set, cell_id, bay_id, prio_cls",UTF-8 CSV; processed minimal data; no raw rasters.
+data/ml_input_table.csv,Input table used for exploratory high-anomaly susceptibility diagnostics.,19003,29,"analysis_cell_set, cell_id, date, high_anomaly_baymonth",UTF-8 CSV; processed minimal data; no raw rasters.
+README.md,Documentation or metadata file.,,,,
+DATA_DICTIONARY.md,Documentation or metadata file.,,,,
+LICENSE,Documentation or metadata file.,,,,
+CITATION.cff,Documentation or metadata file.,,,,
+MISSING_FILES.md,Documentation or metadata file.,,,,
+metadata/data_sources.md,Documentation or metadata file.,,,,
+metadata/processing_notes.md,Documentation or metadata file.,,,,
+metadata/file_manifest.csv,Documentation or metadata file.,,,,
+code/README_code.md,Documentation or metadata file.,,,,
