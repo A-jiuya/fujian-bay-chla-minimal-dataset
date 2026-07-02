@@ -51,9 +51,6 @@ Satellite-derived Chl-a is treated as a screening-level optical indicator. High 
 
 Low-sample bays, especially Luoyuan Bay and Meizhou Bay, should be interpreted cautiously.
 
-## License
-
-This dataset package is released under CC BY 4.0 unless the authors choose a different license before public release. See `LICENSE`.
 
 ## Contact
 
